@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Jeśli korzystasz z tego podręcznika, podaj autora i źródło."
+type: book
+title: "Łączność alarmowa i kryzysowa według ETSI (EMTEL). Podręcznik techniczny"
+authors:
+  - family-names: Brzozowski
+    given-names: Marcin
+    alias: SP8MB
+license: CC-BY-4.0
+version: "1.0"
+date-released: "2026-12-11"
+url: "https://github.com/mbbrzoza/lacznosc-kryzysowa"
+repository-code: "https://github.com/mbbrzoza/lacznosc-kryzysowa"
+languages:
+  - pl
+keywords:
+  - łączność kryzysowa
+  - łączność alarmowa
+  - ETSI
+  - EMTEL
+  - "112"
+  - eCall
+  - NG112
