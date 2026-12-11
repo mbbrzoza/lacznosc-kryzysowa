@@ -30,7 +30,7 @@ PDF jest też w zakładce [Releases](../../releases).
 
 ## Licencja i cytowanie
 
-Podręcznik można swobodnie wykorzystywać w szkołach, na uczelniach i w szkoleniach: kopiować, drukować, rozdawać, cytować, tłumaczyć i przerabiać na własne materiały, także w całości. Warunek jest jeden: podanie autora.
+Podręcznik można swobodnie kopiować, drukować, rozdawać, cytować, tłumaczyć i przerabiać na własne materiały, także w całości. Warunek jest jeden: podanie autora.
 
 Tekst i rysunki własne są na licencji [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl) (Uznanie autorstwa 4.0 Międzynarodowe), pełna treść w pliku [LICENSE](LICENSE).
 
